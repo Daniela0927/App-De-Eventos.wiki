@@ -1,6 +1,7 @@
 **##  App de Eventos – Gestión de Eventos y Recordatorio**
-Equipo de Desarrollo:
-Nombre del equipo: Equipo AppEventos
+
+Equipo de Desarrollo:**GoEvents**
+
 Integrantes:
 * Brayan David Bejarano Mina
 * Rafael Guerrero Estupiñan
