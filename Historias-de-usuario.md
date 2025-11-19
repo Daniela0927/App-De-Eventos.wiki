@@ -19,7 +19,7 @@ HU03 — Ver lista de eventos
 
 HU04 — Ver detalle del evento
 
-C* omo usuario quiero ver toda la información de un evento para decidir si me interesa.
+* Como usuario quiero ver toda la información de un evento para decidir si me interesa.
 
 * Criterios: muestra título, fecha, lugar, descripción y botón de inscripción.
 
