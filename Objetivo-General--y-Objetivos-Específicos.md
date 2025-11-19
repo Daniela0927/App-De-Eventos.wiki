@@ -1,4 +1,5 @@
-Objetivo General
+Objetivo General:
+
 Desarrollar una aplicación móvil para Android (GoEvents) que permita a los usuarios registrarse, crear, visualizar y gestionar eventos, así como inscribirse y consultar sus propios eventos, garantizando una interfaz usable y la persistencia de datos mediante almacenamiento local.
 ***
 
