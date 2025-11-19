@@ -80,3 +80,23 @@ HU13 — Validaciones de formulario
 
 * Criterios: validaciones en crear/editar evento y registro.
 
+HU14 — Notificaciones de Recordatorio
+
+Como usuario, quiero recibir notificaciones antes de que inicie un evento para no olvidar mi asistencia.
+
+* El usuario puede activar o desactivar recordatorios por evento.
+
+* La notificación se envía con la anticipación configurada (ej. 10 min, 1 hora, 1 día).
+
+* Si el evento es eliminado o el usuario cancela su participación, la notificación se cancela.
+
+HU15 — Filtrar eventos por categoría o fecha
+
+Como usuario, quiero filtrar los eventos por categoría o fecha para encontrar más fácilmente los que me interesan.
+
+* El usuario puede seleccionar categoría (ej. académico, personal, social…).
+
+* El sistema filtra y muestra únicamente los eventos correspondientes.
+
+* El usuario puede restablecer el filtro para volver a ver todos los eventos.
+
