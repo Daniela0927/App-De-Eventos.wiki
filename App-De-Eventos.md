@@ -1,4 +1,4 @@
-> * ## App de Eventos – Gestión de Eventos y Recordatorios
+**### > * ## App de Eventos – Gestión de Eventos y Recordatorios**
 Equipo de Desarrollo:
 Nombre del equipo: Equipo AppEventos
 Integrantes:
