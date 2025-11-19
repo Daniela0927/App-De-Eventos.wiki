@@ -1,19 +1,39 @@
-RF1 — Registro de usuario: la app debe permitir registrar un nuevo usuario con nombre, correo y contraseña.
+RF1 — Registro de usuario
 
-RF2 — Inicio de sesión: la app debe permitir iniciar sesión usando correo y contraseña.
+La aplicación debe permitir registrar un nuevo usuario ingresando nombre, correo electrónico y contraseña.
 
-RF3 — Crear evento: un usuario autenticado puede crear un evento con título, fecha, lugar y descripción.
+RF2 — Inicio de sesión
 
-RF4 — Listar eventos públicos: la app debe mostrar una lista con todos los eventos registrados, ordenables por fecha.
+La aplicación debe permitir a los usuarios autenticarse mediante correo y contraseña para acceder a las funcionalidades.
 
-RF5 — Ver detalle de evento: al seleccionar un evento se muestra su información completa.
+RF3 — Crear evento
 
-RF6 — Inscribirse a evento: el usuario puede “inscribirse” o marcar interés en un evento (o marcar favorito).
+Los usuarios autenticados deben poder crear eventos indicando título, fecha, lugar y descripción.
 
-RF7 — Mis eventos: la app debe mostrar eventos creados por el usuario y eventos donde esté inscrito.
+RF4 — Listar eventos públicos
 
-RF8 — Editar / eliminar evento: el creador del evento puede editar o eliminar su evento.
+La aplicación debe mostrar la lista de todos los eventos disponibles, ordenados por fecha o según filtros aplicados.
 
-RF9 — Cerrar sesión: la app permite que el usuario cierre su sesión y regrese al login.
+RF5 — Ver detalle del evento
 
-RF10 — Generar APK: el proyecto debe poder compilarse y generar un archivo APK instalable.
+La aplicación debe mostrar toda la información de un evento cuando el usuario seleccione uno de la lista.
+
+RF6 — Inscribirse o marcar interés
+
+La aplicación debe permitir al usuario registrarse o marcar interés por un evento para agregarlo a su lista personal.
+
+RF7 — Mis eventos
+
+La aplicación debe mostrar los eventos creados por el usuario y los eventos a los que está inscrito.
+
+RF8 — Editar evento
+
+El creador de un evento debe poder modificar su información.
+
+RF9 — Eliminar evento
+
+El creador de un evento debe poder eliminarlo de la lista de eventos.
+
+RF10 — Cerrar sesión
+
+La aplicación debe permitir cerrar sesión y bloquear el acceso a funciones privadas sin autenticación.
